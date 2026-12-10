@@ -1,4 +1,8 @@
 name: Release CI
+
+permissions:
+  id-token: write # Required for npm Trusted Publishing (OIDC)
+  contents: write # Required for semantic-release to push tags and commits
 on:
   push:
     branches:
@@ -30,4 +34,3 @@ jobs:
         run: bun run release
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
