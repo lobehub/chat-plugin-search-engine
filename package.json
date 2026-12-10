@@ -66,6 +66,7 @@
     "@vitest/coverage-v8": "latest",
     "babel-plugin-antd-style": "^1",
     "commitlint": "^17",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "cross-env": "^7",
     "dumi": "^2",
     "dumi-theme-lobehub": "latest",
